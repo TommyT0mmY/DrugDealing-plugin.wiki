@@ -37,20 +37,31 @@ Plants can be brought to **producers** to convert them in the final product that
   **Pages**
   * **drugdealing** or **dd**
   * **setcriminal** or **setnpc**
+  * **removecriminal** or **removenpc**
   * **getplant**
   * **getdrug**
   * **permissions**  
   Lists every permission used by the plugin
 
 * ### /setcriminal or /setnpc
-  **Usage** _/setcriminal \<criminal role> \<name>_  
+  **Usage** _/setcriminal \<criminal role> \<name> [not accepted drug types...]_  
   **Description** _Spawns a criminal NPC_  
+
+  **Drug types**
+  * **COKE_PLANT**
+  * **COKE_PRODUCT**
+  * **WEED_PLANT**
+  * **WEED_PRODUCT**
 
   **Criminal Roles**
   * **Producer**  
   Plants can be brought to producers to convert them in the final product drug rightclicking them with plants in the main hand  
   * **Dealer**   
   Drugs can be brought to dealers to sell them rightclicking them with drugs in the main hand  
+
+* ### /removecriminal or /removenpc
+  **Usage** _/removecriminal_  
+  **Description** _Right clicking an NPC after that command is going to delete it_  
 
 * ### /getplant
   **Usage** _/getplant <plant type>_  
@@ -65,8 +76,43 @@ Plants can be brought to **producers** to convert them in the final product that
 
   **Drug Types**  
    * **weed**  
+   Cannot be consumed
    * **coke**  
-    If consumed will give _Speed 3_
+    If consumed will give _Speed 1_  
+    Shift + Right click to consume  
 
 > ### Permissions
-  ##  TODO  
+
+
+* **drugdealing.plant.coke**  
+Permission to plant coke plant  
+* **drugdealing.plant.weed**   
+Permission to plant weed plant  
+* **drugdealing.harvest.coke**  
+Permission to harvest coke plant  
+* **drugdealing.harvest.weed**  
+Permission to harvest weed plant   
+* **drugdealing.getplant.coke**  
+Permission to execute /getplant coke  
+* **drugdealing.getplant.weed**  
+Permission to execute /getplant weed  
+* **drugdealing.getdrug.coke**  
+Permission to execute /getdrug coke  
+* **drugdealing.getdrug.weed**  
+Permission to execute /getdrug weed  
+* **drugdealing.help**  
+Permission to execute /drugdealing  
+* **drugdealing.setnpc.dealer**  
+Permission to spawn a Dealer NPC  
+* **drugdealing.setnpc.producer**  
+Permission to spawn a Producer NPC  
+* **drugdealing.removenpc.dealer**  
+Permission to remove a Dealer NPC  
+* **drugdealing.removenpc.producer**  
+Permission to remoev a Producer NPC  
+* **drugdealing.usenpc.dealer**  
+Permission to use a Dealer NPC
+* **drugdealing.usenpc.producer**  
+Permission to use a Producer NPC  
+* **drugdealing.consume.coke**  
+Permission to cosume coke drug  
