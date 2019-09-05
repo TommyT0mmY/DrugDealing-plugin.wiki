@@ -31,7 +31,7 @@ Plants can be brought to **producers** to convert them in the final product that
 ###### Commands are only executable by players
 * ### /drugdealing or /dd  
  
-  **Usage** _/drugdealing [page] [page number]_  
+  **Usage** _/drugdealing <page> [page number]_  
   **Description** _Opens ingame help menu_  
 
   **Pages**
