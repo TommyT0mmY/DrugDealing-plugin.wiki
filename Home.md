@@ -7,7 +7,7 @@ Once grown they can be harvested by destroying them by hand or with water or by 
 When harvested correctly the grown plant will drop two plants.  
 Plants can be brought to **producers** to convert them in the final product that can be sold to **dealers**. 
  
-**Supported versions: 1.13.\*, 1.14.\***
+**Supported versions: 1.13.\*, 1.14.\*, 1.15.\***
 
 **Dependencies: Vault 1.7 or higher, Citizens 2.0.25 or higher**
 
