@@ -11,7 +11,7 @@ Plants can be brought to **producers** to convert them in the final product that
 
 **Dependencies: Vault 1.7 or higher, Citizens 2.0.25 or higher**
 
-**Download page: Download page currently not available**
+**[Download page](https://www.spigotmc.org/resources/drugdealing.82163/)**
 
 ![Planted drugs](images/plants.png)
 
@@ -31,7 +31,7 @@ Plants can be brought to **producers** to convert them in the final product that
 ###### Commands are only executable by players
 * ### /drugdealing or /dd  
  
-  **Usage** _/drugdealing <page> [page number]_  
+  **Usage** _/drugdealing \<topic> [page number]_  
   **Description** _Opens ingame help menu_  
 
   **Pages**
