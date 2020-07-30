@@ -64,14 +64,14 @@ Plants can be brought to **producers** to convert them in the final product that
   **Description** _Right clicking an NPC after that command is going to delete it_  
 
 * ### /getplant
-  **Usage** _/getplant <plant type>_  
+  **Usage** _/getplant \<plant type>_  
   **Description** _Gives a drug plant to the player_  
 
   **Plant types**  
   * **weed**  
   * **coke**  
 * ### /getdrug  
-  **Usage** _/getplant <drug type>_  
+  **Usage** _/getplant \<drug type>_  
   **Description** _Gives a drug to the player_  
 
   **Drug Types**  
