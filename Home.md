@@ -13,7 +13,7 @@ Plants can be brought to **producers** to convert them in the final product that
 
 **[Download page](https://www.spigotmc.org/resources/drugdealing.82163/)**
 
-![Planted drugs](images/plants.png)
+![Plantation](images/plantation.png)
 
 > ### Customization
 * ### messages.yml
