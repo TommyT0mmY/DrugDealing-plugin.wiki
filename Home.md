@@ -11,9 +11,13 @@ Plants can be brought to **producers** to convert them in the final product that
 
 **Dependencies: Vault 1.7 or higher, Citizens 2.0.25 or higher**
 
-**[Download page](https://www.spigotmc.org/resources/drugdealing.82163/)**
+### **[Download page](https://www.spigotmc.org/resources/drugdealing.82163/)**
 
-![Plantation](images/plantation.png)
+***
+
+![Plantation](https://github.com/TommyT0mmY/DrugDealing-plugin/blob/master/images/plantation.png?raw=true)
+
+***
 
 > ### Customization
 * ### messages.yml
